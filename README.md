@@ -1,16 +1,37 @@
-## Hi there 👋
+## Hi 👋 I'm Aditya Lagad
 
-<!--
-**adityalagad04/adityalagad04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring Web Developer  
+💻 Frontend Developer (HTML, CSS, JavaScript)  
+📘 Currently learning advanced web development concepts  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
+
+---
+
+### 📌 Projects
+- 🌐 **Portfolio Website**  
+Responsive personal portfolio website  
+🔗 https://github.com/adityalagad04/portfolio-website  
+
+---
+
+### 🎯 Current Focus
+- Strengthening JavaScript fundamentals
+- Building responsive websites
+- Learning GitHub best practices
+
+---
+
+### 📫 Connect With Me
+- GitHub: https://github.com/adityalagad04
+- LinkedIn: (add your LinkedIn link)
+
+---
+
+⭐ Always eager to learn and grow as a web developer
