@@ -30,7 +30,7 @@ Responsive personal portfolio website
 
 ### 📫 Connect With Me
 - GitHub: https://github.com/adityalagad04
-- LinkedIn: (add your LinkedIn link)
+- LinkedIn: https://www.linkedin.com/in/aditya-lagad/
 
 ---
 
